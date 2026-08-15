@@ -1,0 +1,19 @@
+# Environment secrets.
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Data (regenerated automatically, no need to commit)
+data/smartdine.db
+data/faiss_index/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
